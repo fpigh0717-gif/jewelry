@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("/fonts/pretendard/Pretendard-Thin.woff2") format("woff2");
+  font-weight: 100;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("/fonts/pretendard/Pretendard-ExtraLight.woff2") format("woff2");
+  font-weight: 200;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("/fonts/pretendard/Pretendard-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("/fonts/pretendard/Pretendard-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("/fonts/pretendard/Pretendard-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("/fonts/pretendard/Pretendard-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("/fonts/pretendard/Pretendard-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("/fonts/pretendard/Pretendard-ExtraBold.woff2") format("woff2");
+  font-weight: 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("/fonts/pretendard/Pretendard-Black.woff2") format("woff2");
+  font-weight: 900;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --font-serif: "EB Garamond", "Cormorant Garamond", "Bodoni 72", "Didot", Georgia, serif;
+    --font-sans: "Pretendard", "Avenir Next", "Segoe UI", Arial, sans-serif;
+    --background: 35 30% 98%;
+    --foreground: 0 0% 7%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 7%;
+    --primary: 0 0% 3%;
+    --primary-foreground: 40 45% 96%;
+    --secondary: 36 24% 92%;
+    --secondary-foreground: 0 0% 10%;
+    --muted: 35 18% 92%;
+    --muted-foreground: 35 7% 38%;
+    --accent: 39 45% 56%;
+    --accent-foreground: 0 0% 7%;
+    --destructive: 0 74% 42%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 35 14% 84%;
+    --input: 35 14% 84%;
+    --ring: 39 45% 56%;
+    --radius: 1.25rem;
+  }
+
+  .dark {
+    --background: 0 0% 5%;
+    --foreground: 40 30% 96%;
+    --card: 0 0% 8%;
+    --card-foreground: 40 30% 96%;
+    --primary: 40 30% 96%;
+    --primary-foreground: 0 0% 5%;
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 40 30% 96%;
+    --muted: 0 0% 14%;
+    --muted-foreground: 35 9% 68%;
+    --accent: 39 48% 58%;
+    --accent-foreground: 0 0% 5%;
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 39 48% 58%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+
+  ::selection {
+    @apply bg-gold-300 text-black;
+  }
+}
+
+@layer utilities {
+  .luxury-gradient {
+    background:
+      linear-gradient(120deg, rgba(255, 255, 255, 0.88), rgba(255, 248, 231, 0.72)),
+      radial-gradient(circle at 20% 10%, rgba(214, 180, 94, 0.24), transparent 34%);
+  }
+
+  .dark .luxury-gradient {
+    background:
+      linear-gradient(120deg, rgba(8, 8, 8, 0.88), rgba(27, 24, 19, 0.78)),
+      radial-gradient(circle at 20% 10%, rgba(214, 180, 94, 0.18), transparent 34%);
+  }
+}

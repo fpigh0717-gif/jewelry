@@ -1,0 +1,12 @@
+.next
+node_modules
+.env
+.env.local
+dist
+coverage
+*.log
+*.tsbuildinfo
+.tools
+.npm-cache
+.pnpm-home
+.pnpm-store
