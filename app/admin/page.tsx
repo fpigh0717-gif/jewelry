@@ -13,7 +13,7 @@ export default function AdminPage() {
         <Badge>Internal Management</Badge>
         <h1 className="mt-5 font-serif text-6xl md:text-8xl">Admin dashboard</h1>
         <p className="mt-5 max-w-2xl text-muted-foreground">
-          Manage products, inventory, customers, orders, and analytics from a protected Firebase-authenticated surface.
+          Manage products, inventory, customers, orders, and analytics from a protected local admin surface.
         </p>
       </div>
       <AdminDashboard />

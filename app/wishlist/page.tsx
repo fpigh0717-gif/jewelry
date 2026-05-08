@@ -14,7 +14,7 @@ export default function WishlistPage() {
         <Badge>Saved Pieces</Badge>
         <h1 className="mt-5 font-serif text-6xl md:text-8xl">Wishlist</h1>
         <p className="mt-5 max-w-2xl text-muted-foreground">
-          A curated placeholder wishlist. Connect this page to Firebase user profiles or Supabase users for persistent saves.
+          A curated placeholder wishlist. Connect this page to Supabase users for persistent saves when accounts are ready.
         </p>
       </div>
       <ProductGrid products={products.slice(0, 3)} />
